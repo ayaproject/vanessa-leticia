@@ -19,6 +19,35 @@
 #terapias .foto-meditacao { object-position: center 20%; }
 #terapias .foto-respiracao { object-position: center top; }
 </style>
+<style>
+.instagram { background: var(--pale); }
+.instagram .wrap { width: 94%; max-width: 1360px; }
+.instagram-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.instagram-post { min-width: 0; text-align: center; }
+.instagram-post iframe {
+  display: block;
+  width: 100%;
+  height: 610px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+}
+.instagram-post a { display: inline-block; padding: 12px 0; }
+@media (max-width: 1210px) {
+  .instagram .wrap { width: 89%; }
+  .instagram-grid {
+    grid-template-columns: repeat(4, min(88%, 332px));
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 6px 4px;
+  }
+  .instagram-post { scroll-snap-align: start; }
+}
+</style>
 </head>
 <body><header id="inicio"><div class="wrap"><a class="brand" href="index.html" aria-label="Vanessa Letícia, início"><img src="img/vanessa-leticia-lotus.webp" alt="Vanessa Letícia — Terapias e Meditação" width="880" height="290"></a><button type="button" class="menu" aria-expanded="false" aria-controls="nav">Menu</button><nav class="nav" id="nav" aria-label="Principal"><a href="index.html" aria-current="page">Início</a><a href="sobre.html">Sobre</a><a href="servicos.html">Serviços</a><a href="blog.html">Blog</a><a class="btn" href="https://wa.me/5547991841641">Agendar pelo WhatsApp</a></nav></div></header>
 <main><section class="hero" aria-labelledby="titulo"><div class="wrap hero-grid"><div><p class="kicker">Terapia multidimensional</p><h1 id="titulo">Um tempo para<br><em>voltar a si.</em></h1><p class="intro">Meditação guiada e terapias integrativas com Vanessa Letícia, em Balneário Camboriú. Um convite para desacelerar e ouvir o que você sente.</p><div class="actions"><a class="btn" href="servicos.html">Conheça as terapias</a><a class="textlink" href="sobre.html">Sobre Vanessa</a></div></div><figure class="photo"><img src="img/hero.webp" alt="Vanessa Letícia sentada no espaço de atendimento" fetchpriority="high"><span class="seal" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/><circle cx="50" cy="30" r="20"/><circle cx="67.32" cy="40" r="20"/><circle cx="67.32" cy="60" r="20"/><circle cx="50" cy="70" r="20"/><circle cx="32.68" cy="60" r="20"/><circle cx="32.68" cy="40" r="20"/></svg></span></figure></div></section>
@@ -36,6 +65,29 @@
 <section id="sobre" class="wrap chapter about"><figure><img loading="lazy" src="img/praia.webp" alt="Vanessa orientando uma meditação coletiva na praia"></figure><article><p class="kicker">Sobre Vanessa</p><h2>Vanessa <em>Letícia</em></h2><div class="copy"><p>Vanessa Letícia é terapeuta multidimensional em Balneário Camboriú. A meditação guiada e a respiração consciente fazem parte do seu trabalho, tanto nas práticas individuais quanto nos encontros em grupo.</p><p>Para quem está começando, o convite é simples. Sente-se de um jeito confortável, perceba a respiração e reserve alguns minutos para observar como você está hoje.</p></div><a class="textlink" href="#contato">Fale com Vanessa</a></article></section>
 <section class="therapy chapter" id="terapias"><div class="wrap"><div class="sectionhead"><p class="kicker">Atendimentos</p><h2>Conheça as <em>terapias</em></h2></div><div class="cards"><article class="card"><img class="cardPhoto foto-meditacao" loading="lazy" src="img/sobre.webp" alt="Vanessa em uma prática à beira-mar"><h3>Meditação guiada</h3><p>A voz de Vanessa conduz a prática, com convites para perceber o corpo, acompanhar a respiração e trazer a atenção de volta ao presente.</p></article><article class="card"><img class="cardPhoto foto-respiracao" loading="lazy" src="img/respiracao.webp" alt="Prática de respiração na praia"><h3>Respiração consciente</h3><p>Uma pausa para observar o ar entrar e sair. Nos conteúdos da Vanessa, a respiração é um ponto de partida para quem quer começar a meditar.</p></article><article class="card"><img class="cardPhoto" loading="lazy" src="img/espaco.webp" alt="Sala de atendimento com maca e iluminação suave"><h3>Terapia multidimensional</h3><p>Um atendimento individual voltado ao autoconhecimento e à espiritualidade. Converse com Vanessa para entender a proposta da sessão.</p></article></div></div></section>
 <section class="chapter guide"><div class="wrap guidegrid"><div><p class="kicker">Primeira prática</p><h2>Para quem está <em>começando</em></h2><p class="copy">Algumas das perguntas que Vanessa aborda em seus conteúdos sobre meditação.</p></div><div class="questions"><details open><summary>Preciso esvaziar a mente para meditar?</summary><p>Os pensamentos fazem parte da prática. Quando perceber que a atenção se afastou, volte a notar a respiração ou a voz que conduz a meditação.</p></details><details><summary>Como criar o hábito de meditar?</summary><p>Escolha um momento que já faça parte da sua rotina, como depois de acordar. Comece com poucos minutos numa posição confortável e encontre uma duração que funcione para você.</p></details><details><summary>Posso fazer meditação guiada online?</summary><p>Vanessa apresenta práticas presenciais e online. Entre em contato para conversar sobre o formato e consultar a disponibilidade.</p></details></div></div></section>
+<section class="instagram chapter" id="instagram" aria-labelledby="instagram-titulo">
+  <div class="wrap">
+    <h2 id="instagram-titulo" class="sectionhead">Vanessa no <em>Instagram</em></h2>
+    <div class="instagram-grid">
+      <div class="instagram-post">
+        <iframe src="https://www.instagram.com/reel/DejznIPhF25/embed/" title="Reel de Vanessa no Instagram (1 de 4)" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+        <a class="textlink" href="https://www.instagram.com/reel/DejznIPhF25/" target="_blank" rel="noopener noreferrer" aria-label="Abrir reel 1 de 4 no Instagram">Ver no Instagram <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="instagram-post">
+        <iframe src="https://www.instagram.com/reel/De5TsnnJ2-O/embed/" title="Reel de Vanessa no Instagram (2 de 4)" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+        <a class="textlink" href="https://www.instagram.com/reel/De5TsnnJ2-O/" target="_blank" rel="noopener noreferrer" aria-label="Abrir reel 2 de 4 no Instagram">Ver no Instagram <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="instagram-post">
+        <iframe src="https://www.instagram.com/p/DfFR2unFmI_/embed/" title="Publicação de Vanessa no Instagram (3 de 4)" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+        <a class="textlink" href="https://www.instagram.com/p/DfFR2unFmI_/" target="_blank" rel="noopener noreferrer" aria-label="Abrir publicação 3 de 4 no Instagram">Ver no Instagram <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="instagram-post">
+        <iframe src="https://www.instagram.com/reel/DZuU0HQnYOg/embed/" title="Reel de Vanessa no Instagram (4 de 4)" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+        <a class="textlink" href="https://www.instagram.com/reel/DZuU0HQnYOg/" target="_blank" rel="noopener noreferrer" aria-label="Abrir reel 4 de 4 no Instagram">Ver no Instagram <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="contact chapter" id="contato"><div class="wrap"><div><p class="kicker">Contato</p><h2>Vamos conversar?</h2><p>Fale com Vanessa para tirar suas dúvidas sobre as sessões e consultar os horários disponíveis.</p><p>Espaço Quintessência<br>Rua 1542, 748 · Balneário Camboriú, SC<br><a href="https://wa.me/5547991841641">(47) 99184-1641 · WhatsApp</a></p></div><div><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%201542%2C%20748%2C%20Balne%C3%A1rio%20Cambori%C3%BA%2C%20SC%2C%20Brasil" target="_blank" rel="noopener">Como chegar</a></div></div></section></main>
 <footer><div class="wrap"><a href="#inicio" aria-label="Voltar ao início"><img src="img/vanessa-leticia-lotus.webp" alt="Vanessa Letícia — Terapias e Meditação" width="880" height="290" loading="lazy"></a><small>Vanessa Letícia · Terapias integrativas</small><a href="#inicio">Voltar ao início</a></div></footer>
 <script>const menu=document.querySelector('.menu'),nav=document.querySelector('.nav');function toggle(open){menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)}menu.addEventListener('click',()=>toggle(menu.getAttribute('aria-expanded')==='false'));nav.addEventListener('click',()=>toggle(false));document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){toggle(false);menu.focus()}});</script></body></html>
